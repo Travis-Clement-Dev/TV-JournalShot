@@ -1,0 +1,23 @@
+{
+  "name": "tv-journalshot-webhook",
+  "version": "1.0.0",
+  "description": "Lightweight Express server for TradingView webhook endpoint",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "vercel dev"
+  },
+  "keywords": [
+    "tradingview",
+    "webhook",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.0.7"
+  }
+}
